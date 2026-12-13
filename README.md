@@ -351,3 +351,7 @@ GitHub: \[@nandhan2307-blip](https://github.com/nandhan2307-blip)
 ## System Architecture
 
 See [System Architecture](docs/architecture.md) for the architecture diagram, processing stages, data flow, and case-specific handling.
+
+## Decision-Making Process
+
+See [Decision-Making Process](docs/decision-making.md) for details on evidence selection, candidate evaluation, ranking, budget allocation, and case-specific safeguards.
