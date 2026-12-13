@@ -347,3 +347,7 @@ The portfolio repository documents the implementation and evaluation artifacts. 
 
 
 GitHub: \[@nandhan2307-blip](https://github.com/nandhan2307-blip)
+
+## System Architecture
+
+See [System Architecture](docs/architecture.md) for the architecture diagram, processing stages, data flow, and case-specific handling.
